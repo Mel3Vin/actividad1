@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Piedra - Papel - Tijera | Temples & Stcili</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <main class="app">
+    <header class="brand">
+      <h1>Temples & Stcili</h1>
+      <p class="subtitle">Piedra · Papel · Tijera</p>
+    </header>
+
+    <section id="welcome" class="card">
+      <h2>Bienvenido</h2>
+      <p>Introduce tu nombre para empezar a jugar:</p>
+      <div class="row">
+        <input id="playerName" type="text" placeholder="Tu nombre..." />
+        <button id="startBtn">Empezar</button>
+      </div>
+    </section>
+
+    <section id="gameArea" class="card hidden">
+      <div class="info">
+        <div>Jugador: <strong id="displayName"></strong></div>
+        <div>Puntuación: <span id="scorePlayer">0</span> — <span id="scoreComp">0</span> PC</div>
+      </div>
+
+      <div class="choices">
+        <button data-move="piedra" class="move">✊ Piedra</button>
+        <button data-move="papel" class="move">✋ Papel</button>
+        <button data-move="tijera" class="move">✌️ Tijera</button>
+      </div>
+
+      <div id="result" class="result">Elige una opción</div>
+
+      <div class="controls">
+        <button id="resetBtn">Reiniciar</button>
+      </div>
+    </section>
+
+    <footer class="footer">Hecho con estilo "Temples & Stcili" ✨</footer>
+  </main>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
+
+

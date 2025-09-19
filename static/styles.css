@@ -1,0 +1,42 @@
+:root{
+--bg:#f3efe6;
+--card:#fff;
+--accent:#7b5e57; /* earthy */
+--muted:#a88f83;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+margin:0;
+font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+background: linear-gradient(180deg,var(--bg), #efe9e0);
+display:flex;
+align-items:center;
+justify-content:center;
+padding:24px;
+}
+.app{
+width:100%;
+max-width:720px;
+}
+.brand{ text-align:center; margin-bottom:12px }
+.brand h1{ margin:0; font-size:28px; color:var(--accent) }
+.subtitle{ margin:0; color:var(--muted) }
+.card{
+background:var(--card);
+border-radius:14px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+padding:18px;
+margin-bottom:12px;
+}
+.row{display:flex; gap:8px}
+input[type=text]{flex:1;padding:10px;border-radius:8px;border:1px solid #e0d7d2}
+button{cursor:pointer;padding:10px 14px;border-radius:10px;border:0;background:var(--accent);color:#fff}
+.hidden{display:none}
+.info{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;color:var(--muted)}
+.choices{display:flex;gap:12px;justify-content:center;margin-bottom:12px}
+.move{padding:14px 18px;font-size:16px;background:#efe6df;border-radius:12px;color:var(--accent);border:1px solid rgba(0,0,0,0.02);box-shadow:0 6px 12px rgba(123,94,87,0.08)}
+.move:active{transform:translateY(2px)}
+.result{min-height:48px;border-radius:8px;background:#faf6f3;padding:10px;text-align:center;font-weight:600;color:var(--accent)}
+.controls{display:flex;justify-content:center;margin-top:12px}
+.footer{text-align:center;color:var(--muted);font-size:13px}
